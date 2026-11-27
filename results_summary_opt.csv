@@ -1,0 +1,19 @@
+Scenario,Method,Survival_Steps,Max_Angle_rad,RMSE_Angle_rad,Mean_Control_Energy,Saturation_Pct
+normal,PID (Orig),105,0.2185,0.063,8.4154,80.0
+normal,PID (Opt),300,0.0901,0.0112,0.0026,0.0
+normal,LQR (Orig),300,0.1195,0.0547,8.5456,84.0
+normal,DLQR (Opt),300,0.0908,0.0112,0.0026,0.0
+normal,PPO (Orig),300,0.0739,0.0089,0.013,0.0
+normal,PPO (Robust),300,0.0871,0.0099,0.0041,0.0
+disturbance,PID (Orig),105,0.2185,0.063,8.4154,80.0
+disturbance,PID (Opt),300,0.0901,0.0226,0.0153,0.0
+disturbance,LQR (Orig),300,0.1808,0.0587,8.53,84.3
+disturbance,DLQR (Opt),300,0.0929,0.0232,0.0138,0.0
+disturbance,PPO (Orig),125,0.2079,0.0321,0.1482,0.8
+disturbance,PPO (Robust),300,0.0871,0.0235,0.0138,0.0
+gravity_shift,PID (Orig),300,0.1062,0.0471,8.1438,84.7
+gravity_shift,PID (Opt),300,0.0913,0.0124,0.0034,0.0
+gravity_shift,LQR (Orig),300,0.1144,0.0505,8.298,82.0
+gravity_shift,DLQR (Opt),300,0.0919,0.0125,0.0035,0.0
+gravity_shift,PPO (Orig),300,0.075,0.0095,0.0139,0.0
+gravity_shift,PPO (Robust),300,0.0882,0.0103,0.0045,0.0
