@@ -1,0 +1,10 @@
+Scenario,Method,Survival_Steps,Max_Angle_rad,RMSE_Angle_rad,Mean_Control_Energy
+normal,PID,105,0.2185,0.063,8.4154
+normal,LQR,300,0.1195,0.0547,8.5456
+normal,PPO,300,0.0739,0.0089,0.013
+disturbance,PID,105,0.2185,0.063,8.4154
+disturbance,LQR,300,0.1808,0.0587,8.53
+disturbance,PPO,125,0.2079,0.0321,0.1482
+gravity_shift,PID,300,0.1062,0.0471,8.1438
+gravity_shift,LQR,300,0.1144,0.0505,8.298
+gravity_shift,PPO,300,0.075,0.0095,0.0139
